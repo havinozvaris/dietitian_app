@@ -1,0 +1,6 @@
+__pycache__/
+*.db
+*.xlsx
+.venv/
+.DS_Store
+CPP/bmi
